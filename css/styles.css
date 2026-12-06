@@ -507,14 +507,18 @@ h3 {
 
 .captura { margin-top: var(--space-3); }
 
-.captura img {
+.captura img,
+.captura video {
   display: block;
   width: 100%;
+  max-width: 48rem;
   height: auto;
-  background: #fff;
+  background: #111;
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
 }
+
+.captura img { background: #fff; }
 .frame.video { aspect-ratio: 16 / 9; min-height: 12.5rem; max-width: 48rem; }
 
 .frame p {

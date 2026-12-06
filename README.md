@@ -33,13 +33,9 @@ Luego entra a http://localhost:8080
 
 ## Cómo completar un espacio
 
-Busca en el archivo el texto `Pendiente de completar` y sustitúyelo por el dato real. En la portada faltan los dos integrantes, el profesor, el programa, la ciudad y la fecha.
+La portada ya tiene los integrantes, el profesor, el programa, la ciudad y la fecha que enviaron por WhatsApp.
 
-El video de sustentación dura como máximo tres minutos. Cuando exista el archivo, en `seleccionando-modelos.html` sustituye el recuadro de la sección Video por:
-
-```html
-<video controls src="assets/video/sustentacion.mp4"></video>
-```
+El video de sustentación está en `assets/video/sustentacion.mp4` y se reproduce en Seleccionando modelos. Dura 2:57. El archivo original pesaba 134 MB; se redujo para poder publicarlo.
 
 Las capturas de la exploración inicial ya están en `assets/img/`. Si los integrantes toman otras, sustituyen el archivo y conservan el título y la fuente en el pie de la figura.
 
